@@ -2,7 +2,7 @@
 
 一款向經典 16-bit 復古橫向捲軸動作射擊街機致敬的 **100% 原創 IP** 單關完整版遊戲，所有遊戲美術皆透過 **Google Flow（`Nano Banana 3`）** 生成，並以 **Python Pillow** 自動去背與對齊後，由 **HTML5 Canvas + ES Modules + Web Audio API** 零外部依賴引擎驅動。
 
-- **線上直接試玩（Live Demo）**：將在開啟 GitHub Pages 後更新為公開試玩網址
+- **線上直接試玩（Live Demo）**：https://nutcelvischen-jpg.github.io/iron-vanguard-red-shore/
 - **內含可重用 AI Agent Skill**：[skills/retro-run-and-gun-game/SKILL.md](./skills/retro-run-and-gun-game/SKILL.md)（可讓其他人的 AI Agent 直接接手學會整套 AI 生圖＋去背切圖＋HTML5 街機引擎＋程式配樂流程）
 
 ---
@@ -11,7 +11,7 @@
 
 本倉庫遵循開放式 `SKILL.md` 規範，將完整的「AI 美術生成 → Pillow 自動去背切格 → HTML5 1P/2P 街機引擎 → Web Audio FM 程式配樂」流程封裝於 `skills/retro-run-and-gun-game/`：
 
-- **Antigravity / Claude Code / Codex / Gemini CLI**：將 `skills/retro-run-and-gun-game/` 複製到您的 `.agents/skills/` 或全域技能目錄（推送上 GitHub 後亦可直接使用 `npx skills add <owner>/iron-vanguard-red-shore` 安裝）。
+- **Antigravity / Claude Code / Codex / Gemini CLI**：可直接執行 `npx skills add nutcelvischen-jpg/iron-vanguard-red-shore`，或將 `skills/retro-run-and-gun-game/` 複製到您的 `.agents/skills/` / 全域技能目錄。
 - **內容包含**：
   - `SKILL.md`：分階段執行藍圖與驗證清單
   - `references/prompts.md`：Google Flow（`Nano Banana 3`）與本機 Stable Diffusion 3 通用像素美術 Prompt 模板
