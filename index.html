@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRON VANGUARD: RED SHORE — 鐵血先鋒：紅岸突圍</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="cabinet">
+    <header class="cabinet-header">
+      <div class="brand">
+        <span class="badge">16-BIT ARCADE</span>
+        <h1>IRON VANGUARD: RED SHORE <span class="sub">鐵血先鋒：紅岸突圍</span></h1>
+      </div>
+      <div class="header-actions">
+        <button id="btn-ost" class="chip accent" type="button" title="Audition Soundtrack (T)">♪ OST: TITLE</button>
+        <button id="btn-bgm" class="chip" type="button" title="Toggle Music (B)">BGM: ON</button>
+        <button id="btn-crt" class="chip" type="button" title="Toggle CRT Scanlines (C)">CRT: ON</button>
+        <button id="btn-mute" class="chip" type="button" title="Toggle SFX (M)">SFX: ON</button>
+        <button id="btn-pause" class="chip" type="button" title="Pause (P)">PAUSE</button>
+      </div>
+    </header>
+
+    <div class="screen-bezel" id="screen-bezel">
+      <canvas id="game-canvas" width="480" height="270"></canvas>
+      <div class="crt-overlay" id="crt-overlay" aria-hidden="true"></div>
+    </div>
+
+    <footer class="controls-bar">
+      <div class="ctrl-group">
+        <span class="tag p1">P1 VIPER</span>
+        <span>移動/8向瞄準 <b>W A S D</b> · 射擊 <b>J</b> / <b>F</b> · 跳躍 <b>K</b> / <b>G</b></span>
+      </div>
+      <div class="ctrl-group">
+        <span class="tag p2">P2 BLAZE</span>
+        <span>移動/8向瞄準 <b>↑ ← ↓ →</b> · 射擊 <b>,</b> / <b>I</b> / <b>Num1</b> · 跳躍 <b>.</b> / <b>O</b> / <b>Num2</b></span>
+      </div>
+      <div class="ctrl-group solo-note">
+        <span>單人模式同時支援兩組按鍵（WASD+J/K 或 方向鍵+Z/X） · 下+跳躍可穿透下層平台 · <b>B</b> 音樂開關 · <b>T</b> 切換試聽曲目 · <b>P</b> 暫停 · <b>M</b> 音效靜音 · <b>C</b> 掃描線</span>
+      </div>
+    </footer>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

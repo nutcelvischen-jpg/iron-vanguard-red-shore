@@ -1,0 +1,22 @@
+# Unrelated local workspace projects
+flow-3d-demo/
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
